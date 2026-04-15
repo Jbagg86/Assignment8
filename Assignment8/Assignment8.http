@@ -1,0 +1,30 @@
+###
+
+PUT https://localhost:7031/movies/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Updated Movie",
+  "releaseDate": "2000-01-01T00:00:00",
+  "price": 12.99,
+  "genre": "Action",
+  "rank": 1,
+  "imageUri": "\\images\\Movies\\updatedmovie.jpg"
+}
+###
+
+POST https://localhost:7031/movies
+Content-Type: application/json
+
+{
+  "title": "Add Test Movie",
+  "releaseDate": "2024-05-01T00:00:00",
+  "price": 10.99,
+  "genre": "Drama",
+  "rank": 10,
+  "imageUri": "\\images\\Movies\\addtest.jpg"
+}
+###
+
+DELETE https://localhost:7031/movies/16
